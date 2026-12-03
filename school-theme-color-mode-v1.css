@@ -1,0 +1,395 @@
+/* Shared presentation for the exported GitHub Pages routes. */
+:root {
+  --paper: #fff;
+  --soft-surface: #f4f4f4;
+  --ink: #191919;
+  --muted-ink: #535353;
+  --line: #d9d9d9;
+  --button-line: #777;
+  --dark-olive: #191919;
+  --olive: #535353;
+  --bone: #dedede;
+  --cream: #fff;
+  --merlot: #333;
+  --gold: #bcbcbc;
+  --graphite: #191919;
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+}
+
+:root :focus-visible {
+  outline-color: #555;
+}
+
+:root body > .site-header {
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+}
+
+:root .site-header-inner.wrap {
+  inline-size: min(calc(100% - 2rem), 100rem);
+  max-inline-size: none;
+  min-block-size: 4.25rem;
+  gap: .65rem;
+  padding-inline: 0;
+}
+
+:root .site-header .brand {
+  justify-self: start;
+  flex-shrink: 1;
+  min-inline-size: 0;
+  gap: .5rem;
+  color: var(--ink);
+}
+
+:root .site-header .brand::after { content: none; }
+
+:root .site-header .brand svg {
+  inline-size: clamp(1.5rem, 2.5vw, 2.25rem);
+  block-size: auto;
+  color: var(--ink);
+}
+
+:root .site-header .brand strong {
+  font-size: clamp(.85rem, 1.35vw, 1.125rem);
+}
+
+:root .site-header .brand small {
+  font-size: clamp(.68rem, 1vw, .84rem);
+  color: var(--muted-ink);
+}
+
+:root .site-header .main-nav {
+  margin-inline-start: 0;
+}
+
+:root .site-header :is(.main-nav a, .guide-toggle) {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+:root .site-header .main-nav [data-active=true]::after {
+  background: var(--ink);
+  block-size: 1px;
+}
+
+:root .site-header .guide-dropdown {
+  border-color: var(--line);
+  border-radius: .65rem;
+  background: var(--paper);
+  color: var(--ink);
+  box-shadow: 0 8px 30px #0001;
+}
+
+:root .site-header .guide-dropdown a:hover {
+  background: var(--soft-surface);
+}
+
+:root .site-header .header-actions {
+  justify-self: end;
+  margin-inline-start: 0;
+  gap: .45rem;
+  flex-shrink: 0;
+}
+
+:root .site-header .header-actions .icon-button {
+  place-items: center;
+  min-inline-size: 44px;
+  min-block-size: 44px;
+  border: 1px solid var(--line);
+  border-radius: .7rem;
+  background: var(--soft-surface);
+  color: var(--ink);
+  box-shadow: none;
+  transition: background-color .16s ease, color .16s ease;
+}
+
+:root .site-header .header-actions .icon-button:hover {
+  border-color: var(--ink);
+  background: var(--ink);
+  color: var(--paper);
+}
+
+:root .site-header :focus-visible {
+  outline-color: #555;
+}
+
+@media (min-width: 791px) {
+  :root .site-header-inner.wrap {
+    display: grid;
+    grid-template-columns: minmax(max-content, 1fr) auto minmax(max-content, 1fr);
+    grid-template-areas: "school menu contact";
+  }
+
+  :root .site-header .brand { grid-area: school; }
+
+  :root .site-header .main-nav {
+    grid-area: menu;
+    gap: clamp(.65rem, 1.6vw, 1.65rem);
+    justify-content: center;
+  }
+
+  :root .site-header .header-actions { grid-area: contact; }
+}
+
+@media (max-width: 790px) {
+  :root .site-header-inner.wrap {
+    inline-size: calc(100% - 1.25rem);
+    min-block-size: 3.75rem;
+  }
+
+  :root .site-header .header-actions { gap: .2rem; }
+
+  :root .site-header .main-nav {
+    border-color: var(--line);
+    border-radius: 0 0 .65rem .65rem;
+    background: var(--paper);
+  }
+}
+
+/* Homepage */
+:root .academy-home {
+  --paper: #fff;
+  --warm-paper: #f4f4f4;
+  --ink: #191919;
+  --subtle-ink: #535353;
+  --rule: #d9d9d9;
+  --home-deep: #151515;
+  --home-light: #fff;
+}
+
+:root .academy-home .home-hero,
+:root .academy-home .home-hero__media {
+  background-color: #181818;
+}
+
+:root .academy-home .home-hero__media img { visibility: hidden; }
+
+:root .academy-home .home-hero__media {
+  background: #181818 url("images/spa-hero-treatment.jpg") 56% center / cover no-repeat;
+}
+
+:root .academy-home .home-hero__frame::after {
+  background: #242424 url("images/spa-hero-still-life.jpg") center / cover no-repeat;
+}
+
+:root .academy-home .home-hero__media::after {
+  background: linear-gradient(90deg, #080808da, #09090991 70%, #10101029);
+}
+
+:root .academy-home .home-hero__intro :is(.home-eyebrow, h1, .home-hero__description) {
+  color: #fff;
+}
+
+:root .academy-home .home-hero__actions .home-action {
+  border-color: #fff;
+  background: #1118;
+  color: #fff;
+}
+
+:root .academy-home .home-hero__actions .home-action:hover {
+  background: #fff;
+  color: #181818;
+}
+
+:root .academy-home .home-course-card__media {
+  background: var(--soft-surface);
+}
+
+:root .academy-home :is(.home-course-card__link, .home-about .home-action, .home-carousel-arrow, .home-guide__contacts a) {
+  border-color: var(--button-line);
+}
+
+:root .academy-home .home-gallery__source > span,
+:root .academy-home .home-gallery__slide figcaption {
+  background: #181818;
+}
+
+:root .academy-home .home-gallery__slide img {
+  filter: none;
+}
+
+:root .academy-home .home-signature__price,
+:root .academy-home .home-signature__original {
+  font-style: normal;
+}
+
+@media (max-width: 650px) {
+  :root .academy-home .home-hero__media {
+    background-position: 54% 55%;
+  }
+
+  :root .academy-home .home-hero__media::after {
+    background: linear-gradient(180deg, #080808ef, #080808b3 57%, #10101024);
+  }
+}
+
+/* Course pages, About, and Student Guide */
+:root .content_page__XnvLX {
+  background: var(--paper);
+  color: var(--ink);
+}
+
+:root .content_page__XnvLX .content_masthead__raCXT {
+  background: var(--soft-surface);
+  border-color: var(--line);
+  color: var(--ink);
+}
+
+.content_page__XnvLX .content_masthead__raCXT::after,
+.content_page__XnvLX .content_mastheadBotanical__Khezs {
+  display: none;
+}
+
+.content_page__XnvLX :is(.content_breadcrumb__mlltX, .content_intro__R_iZh, .content_eyebrow__hKMYB, .content_label__kBoD2, .content_stats__S6Pcb dt, .content_questionCount__tgSJ_) {
+  color: var(--muted-ink);
+}
+
+.content_page__XnvLX :is(.content_panel__Zgbbc, .content_tile__u_YOM) {
+  border-color: var(--line);
+  border-radius: .55rem;
+  background: var(--paper);
+}
+
+.content_page__XnvLX :is(.content_primaryLink__tIJWp, .content_outlineLink__bShcX) {
+  border: 1px solid var(--button-line);
+  border-radius: .45rem;
+  box-shadow: none;
+}
+
+.content_page__XnvLX .content_primaryLink__tIJWp {
+  background: #191919;
+  color: #fff;
+}
+
+.content_page__XnvLX .content_primaryLink__tIJWp:hover {
+  background: #363636;
+  color: #fff;
+}
+
+.content_page__XnvLX .content_outlineLink__bShcX {
+  background: #fff;
+  color: #191919;
+}
+
+.content_page__XnvLX .content_outlineLink__bShcX:hover {
+  background: var(--soft-surface);
+  color: #191919;
+}
+
+.content_page__XnvLX :is(.content_map__KXjxZ, .content_visual__JXntV) {
+  border-radius: .55rem;
+}
+
+.content_page__XnvLX .content_mapPreview__dmRhl {
+  background: var(--soft-surface);
+}
+
+.content_page__XnvLX :is(.content_search__BwWVa input, .content_filter__iO0tj) {
+  border-color: var(--button-line);
+  border-radius: .45rem;
+  background: var(--paper);
+}
+
+.content_page__XnvLX .content_filter__iO0tj[aria-pressed=true] {
+  background: #191919;
+  color: #fff;
+}
+
+.content_page__XnvLX .content_filter__iO0tj:hover:not([aria-pressed=true]) {
+  background: var(--soft-surface);
+}
+
+.content_page__XnvLX :is(.content_accordion__tnOCC, .content_accordion__tnOCC details) {
+  border-color: var(--line);
+}
+
+/* Theme control and the saved dark palette. Light uses the existing site theme. */
+:root .site-header .header-actions .theme-toggle {
+  display: inline-grid;
+}
+
+:root[data-piyamontri-color-mode="dark"] {
+  color-scheme: dark;
+  --paper: #171717;
+  --soft-surface: #222;
+  --ink: #f5f5f5;
+  --muted-ink: #c8c8c8;
+  --line: #444;
+  --button-line: #999;
+  --dark-olive: #ededed;
+  --olive: #c8c8c8;
+  --bone: #ccc;
+  --cream: #171717;
+  --merlot: #dedede;
+  --gold: #bcbcbc;
+  --graphite: #fafafa;
+}
+
+:root[data-piyamontri-color-mode="dark"] body > header.site-header {
+  background: var(--paper);
+  border-color: var(--line);
+  color: var(--ink);
+}
+
+:root[data-piyamontri-color-mode="dark"] :focus-visible {
+  outline-color: #e2e2e2;
+}
+
+:root[data-piyamontri-color-mode="dark"] .academy-home {
+  --paper: #171717;
+  --warm-paper: #222;
+  --ink: #f5f5f5;
+  --subtle-ink: #c8c8c8;
+  --rule: #444;
+}
+
+:root[data-piyamontri-color-mode="dark"] .academy-home :is(.home-about, .home-guide, .home-guide__title, .home-guide__links, .home-guide__link, .home-guide__contacts a) {
+  color: var(--ink);
+}
+
+:root[data-piyamontri-color-mode="dark"] .academy-home .home-guide__contacts a:hover {
+  background: #353535;
+}
+
+:root[data-piyamontri-color-mode="dark"] .content_page__XnvLX :is(.content_primaryLink__tIJWp, .content_filter__iO0tj[aria-pressed="true"]) {
+  border-color: #d9d9d9;
+  background: #ededed;
+  color: #171717;
+}
+
+:root[data-piyamontri-color-mode="dark"] .content_page__XnvLX .content_primaryLink__tIJWp:hover {
+  background: #fff;
+  color: #171717;
+}
+
+:root[data-piyamontri-color-mode="dark"] .content_page__XnvLX .content_outlineLink__bShcX {
+  background: transparent;
+  color: var(--ink);
+}
+
+:root[data-piyamontri-color-mode="dark"] .content_page__XnvLX .content_outlineLink__bShcX:hover {
+  background: #353535;
+  color: var(--ink);
+}
+
+:root[data-piyamontri-color-mode="dark"] .content_page__XnvLX .content_visual__JXntV {
+  background: var(--soft-surface);
+}
+
+:root[data-piyamontri-color-mode="dark"] .content_page__XnvLX .content_visual__JXntV figcaption {
+  color: var(--ink);
+}
+
+@media (max-width: 370px) {
+  :root .site-header .header-actions { gap: .125rem; }
+
+  :root .site-header .header-actions .icon-button {
+    flex-basis: 40px;
+    inline-size: 40px;
+    min-inline-size: 40px;
+  }
+}
