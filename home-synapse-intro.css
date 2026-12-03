@@ -1,0 +1,77 @@
+/* Scoped Synapse Folio-inspired grid and cursor selection layer. */
+.academy-home .synapse-motion-layer {
+  position: absolute;
+  z-index: 5;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: linear-gradient(#ffffff28 1px, transparent 1px),
+    linear-gradient(90deg, #ffffff28 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+.academy-home .synapse-motion-selection,
+.academy-home .synapse-motion-sweep,
+.academy-home .synapse-motion-cursor {
+  position: absolute;
+  opacity: 0;
+}
+
+.academy-home .synapse-motion-selection {
+  border: 1px solid #fff;
+  box-shadow: inset 0 0 0 1px #0007;
+}
+
+.academy-home .synapse-motion-sweep {
+  background: linear-gradient(90deg, #111, #333);
+}
+
+.academy-home .synapse-motion-cursor {
+  top: 0;
+  left: 0;
+  width: 1.1rem;
+  height: 1.4rem;
+  background: white;
+  clip-path: polygon(0 0, 100% 63%, 60% 67%, 70% 100%, 50% 100%, 37% 72%, 3% 96%);
+}
+
+.academy-home .synapse-motion-button {
+  position: absolute;
+  z-index: 6;
+  inset: 1rem 1rem auto auto;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 1px solid #fff8;
+  border-radius: 50%;
+  background: #111b;
+  color: white;
+}
+
+.academy-home .synapse-motion-button:focus-visible { outline-color: #fff; }
+
+.academy-home .synapse-motion-button:hover {
+  background: white;
+  color: #151515;
+}
+
+.academy-home .synapse-motion-button::before {
+  content: "";
+  width: .7rem;
+  height: .8rem;
+  background: currentColor;
+  clip-path: polygon(0 0, 100% 50%, 0 100%);
+}
+
+.academy-home .synapse-motion-button[data-playing="true"]::before {
+  height: .7rem;
+  clip-path: none;
+}
+
+.academy-home .synapse-motion-button[hidden] { display: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  .academy-home .synapse-motion-layer,
+  .academy-home .synapse-motion-button { display: none; }
+}
