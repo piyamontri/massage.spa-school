@@ -5,7 +5,7 @@
 5:I[9312,["500","$2","875","$3","177","$4"],"SiteHeader"]
 6:I[7121,[],""]
 7:I[4581,[],""]
-c:"static/chunks/app/student-guide/faq/page-7a1b61167675ba4e.js"
+c:"static/chunks/app/student-guide/faq/page-7a1b61167675ba4e-assistant.js"
 d:I[8500,["500","$2","876","$c"],""]
 e:I[8970,["500","$2","876","$c"],"FaqSearch"]
 13:"ViewportBoundary"
