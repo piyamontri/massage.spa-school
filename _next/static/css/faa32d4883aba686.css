@@ -96,16 +96,19 @@ body:has(> .academy-home) .guide-dropdown a:hover {
   body:has(> .academy-home) .site-header-inner {
     display: grid;
     grid-template-columns: minmax(max-content, 1fr) auto minmax(max-content, 1fr);
-    grid-template-areas: "menu school contact";
+    grid-template-areas: "school menu contact";
   }
 
   body:has(> .academy-home) .main-nav {
     grid-area: menu;
-    justify-content: start;
+    justify-content: center;
     gap: clamp(.65rem, 1.25vw, 1.35rem);
   }
 
-  body:has(> .academy-home) .brand { grid-area: school; }
+  body:has(> .academy-home) .brand {
+    grid-area: school;
+    justify-self: start;
+  }
 
   body:has(> .academy-home) .header-actions {
     grid-area: contact;
