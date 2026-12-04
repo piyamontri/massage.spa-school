@@ -7,8 +7,8 @@ const course = document.querySelector('#course');
 courses.forEach(([name,en,img,description,duration])=>{
 course.add(new Option(name + ' (' + duration + ' ชั่วโมง)', String(duration)));
 const card=document.createElement('article');
-card.innerHTML='<img alt="ภาพประกอบการนวดและสปา" loading="lazy" src="'+img+'"><div><small>'+en+'</small><h3>'+name+'</h3><p>'+duration+' ชั่วโมง · 6,500 บาท</p><button>ดูรายละเอียดหลักสูตร</button></div>';
-card.querySelector('button').onclick=()=>{document.querySelector('#title').textContent=name;document.querySelector('#desc').textContent=description;document.querySelector('#course-fee').textContent=duration+' ชั่วโมง · 6,500 บาทต่อคน';modal.showModal()};
+card.innerHTML='<img alt="ภาพประกอบการนวดและสปา" loading="lazy" src="'+img+'"><div><small>'+en+'</small><h3>'+name+'</h3><p>'+duration+' ชั่วโมง · 5,900 บาท</p><button>ดูรายละเอียดหลักสูตร</button></div>';
+card.querySelector('button').onclick=()=>{document.querySelector('#title').textContent=name;document.querySelector('#desc').textContent=description;document.querySelector('#course-fee').textContent=duration+' ชั่วโมง · 5,900 บาทต่อคน';modal.showModal()};
 document.querySelector('#cards').append(card)});
 document.querySelector('#close').onclick=()=>modal.close();
 
